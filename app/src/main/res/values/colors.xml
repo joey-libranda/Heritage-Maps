@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Brand -->
+    <color name="primary">#1A3C5E</color>
+    <color name="primary_variant">#0F2540</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- Secondary / Accent -->
+    <color name="secondary">#00B4A6</color>
+    <color name="secondary_variant">#007F75</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <!-- Surface / Background -->
+    <color name="background">#E8EDF2</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_background">#1A1A2E</color>
+    <color name="on_surface">#1A1A2E</color>
+
+    <!-- Error -->
+    <color name="error">#E53935</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <!-- Dark theme equivalents -->
+    <color name="dark_primary">#4A90C4</color>
+    <color name="dark_background">#0D1B2A</color>
+    <color name="dark_surface">#1A2A3A</color>
+    <color name="dark_on_background">#E8EDF2</color>
+    <color name="dark_on_surface">#E8EDF2</color>
+</resources>
